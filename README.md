@@ -36,7 +36,11 @@
 ## 📫 Contact Me
 
 <p>
-<a href="mailto:mohamedels312ead@gmail.com">
-<img src="https://img.shields.io/badge/Email-mohamedels312ead%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  <a href="mailto:mohamedels312ead@gmail.com">
+    <img src="https://img.shields.io/badge/Email-mohamedels312ead%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <br/>
+ <a href="https://www.linkedin.com/in/mohamed-elsayed-21651624a/">
+  <img src="https://img.shields.io/badge/LinkedIn-%2Fin%2Fmohamed--elsayed-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 </p>
