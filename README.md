@@ -1,16 +1,38 @@
-## Hi there 👋
+# السلام عليكم ورحمة الله، اللهم صلِّ وسلم وبارك على نبينا محمد 🤍
 
-<!--
-**MOELSAYEDOSMAN/MOELSAYEDOSMAN** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi 👋, I'm Mohamed Elsayed Osman
 
-Here are some ideas to get you started:
+## 🚀 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* 💻 Full Stack Developer & DevOps Enthusiast
+* 🌍 From Alexandria, Egypt
+* ⚡ Passionate about building scalable systems
+
+---
+
+## 🛠️ Languages and Tools
+
+<p align="left">
+
+<img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=c-sharp&logoColor=white" />
+<img src="https://img.shields.io/badge/ASP.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Blazor-5C2D91?style=for-the-badge&logo=blazor&logoColor=white" />
+<img src="https://img.shields.io/badge/.NET%20MAUI-0078D4?style=for-the-badge&logo=dotnet&logoColor=white" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+<img src="https://img.shields.io/badge/NGINX-009639?style=for-the-badge&logo=nginx&logoColor=white" />
+<img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" />
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+<img src="https://img.shields.io/badge/Frappe-0089FF?style=for-the-badge&logostyle=for-the-badge" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Riot-CA0C2C?style=for-the-badge" />
+
+</p>
+
+---
+## 📫 Contact Me
+
+<p>
+<a href="mailto:mohamedels312ead@gmail.com">
+<img src="https://img.shields.io/badge/Email-mohamedels312ead%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+</a>
+</p>
